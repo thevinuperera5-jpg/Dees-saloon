@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --cosmic-bg: #05050a;
+  --cosmic-surface: #0b0c16;
+  --cosmic-text: #f5f5fa;
+  --cosmic-muted: #9b9db8;
+}
+
+html,
+body {
+  background-color: var(--cosmic-bg);
+  color: var(--cosmic-text);
+  min-height: 100%;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

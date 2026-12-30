@@ -1,0 +1,77 @@
+import type { SceneId, SceneMetadata } from "@/types";
+
+export const SCENE_ORDER: readonly SceneId[] = [
+  "intro",
+  "solar-system",
+  "beauty-lab",
+  "salon",
+  "gallery",
+  "team",
+  "booking",
+] as const;
+
+export const SCENES_METADATA: Record<SceneId, SceneMetadata> = {
+  intro: {
+    id: "intro",
+    order: 1,
+    title: "Cosmic Entrance",
+    subtitle: "Enter the Beauty Galaxy",
+    slug: "#intro",
+    cameraPosition: [0, 0, 12],
+    cameraTarget: [0, 0, 0],
+  },
+  "solar-system": {
+    id: "solar-system",
+    order: 2,
+    title: "Beauty Solar System",
+    subtitle: "Explore signature services",
+    slug: "#services",
+    cameraPosition: [0, 6, 18],
+    cameraTarget: [0, 0, 0],
+  },
+  "beauty-lab": {
+    id: "beauty-lab",
+    order: 3,
+    title: "Cosmic Beauty Laboratory",
+    subtitle: "Formulations and rituals",
+    slug: "#laboratory",
+    cameraPosition: [4, 2, 10],
+    cameraTarget: [0, 0, 0],
+  },
+  salon: {
+    id: "salon",
+    order: 4,
+    title: "Futuristic Salon",
+    subtitle: "Step inside our space",
+    slug: "#salon",
+    cameraPosition: [0, 3, 12],
+    cameraTarget: [0, 1, 0],
+  },
+  gallery: {
+    id: "gallery",
+    order: 5,
+    title: "Beauty Transformation Gallery",
+    subtitle: "Curated artistry",
+    slug: "#gallery",
+    cameraPosition: [0, 1.5, 10],
+    cameraTarget: [0, 1.5, 0],
+  },
+  team: {
+    id: "team",
+    order: 6,
+    title: "Meet the Beauty Artists",
+    subtitle: "The minds behind the craft",
+    slug: "#team",
+    cameraPosition: [0, 2, 11],
+    cameraTarget: [0, 1, 0],
+  },
+  booking: {
+    id: "booking",
+    order: 7,
+    title: "WhatsApp Booking Experience",
+    subtitle: "Reserve your session",
+    slug: "#booking",
+    cameraPosition: [0, 0, 9],
+    cameraTarget: [0, 0, 0],
+  },
+};
